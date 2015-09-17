@@ -43,6 +43,6 @@ func saveAsPNG(layer *gopsd.Layer) {
 ### Result
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| ![](https://raw.githubusercontent.com/solovev/gopsd/master/examples/images/Ellipse.png)      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
