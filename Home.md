@@ -44,4 +44,4 @@ func saveAsPNG(layer *gopsd.Layer) {
 | Ellipse | 
 | ------------- |
 | ![](https://raw.githubusercontent.com/solovev/gopsd/master/examples/images/Ellipse.png) |
-| <img src="https://raw.githubusercontent.com/solovev/gopsd/master/examples/images/Ellipse.png" alt="Ellipse" style="width: 100px;"/> 
+| <img src="https://raw.githubusercontent.com/solovev/gopsd/master/examples/images/Ellipse.png" alt="Ellipse" style="width: 100px; height: 20px;"/> 
