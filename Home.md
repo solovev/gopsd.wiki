@@ -38,5 +38,6 @@ func saveAsPNG(layer *gopsd.Layer) {
 ```
 ### test.psd
 > ![photoshop](https://raw.githubusercontent.com/solovev/gopsd/master/examples/images/readme_preview.png)
+
 ---
 ### Result
