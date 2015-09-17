@@ -1,3 +1,3 @@
 Welcome to the gopsd wiki!
 
-    2222
+    ![photoshop](https://raw.githubusercontent.com/solovev/gopsd/master/examples/images/readme_preview.png)
